@@ -1,0 +1,102 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --danger: #dc2626;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 2rem 1rem;
+}
+
+.app {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.app-header h1 { margin: 0; font-size: 1.5rem; }
+
+.banner {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  color: #92400e;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.hidden { display: none; }
+
+.task-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.primary-btn { background: var(--primary); color: #fff; border-color: var(--primary); }
+.secondary-btn { background: #f3f4f6; color: var(--text); }
+.danger-btn { color: var(--danger); border-color: #fecaca; }
+
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-btn.active { background: var(--text); color: #fff; border-color: var(--text); }
+
+.task-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.task-main { display: flex; align-items: flex-start; gap: 0.6rem; flex: 1; }
+.task-title.completed { text-decoration: line-through; color: var(--muted); }
+.task-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.25rem; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.tag { background: #eff6ff; color: #1d4ed8; padding: 0.1rem 0.45rem; border-radius: 999px; }
+.tag.urgent { background: #fee2e2; color: #b91c1c; }
+.task-actions { display: flex; gap: 0.4rem; }

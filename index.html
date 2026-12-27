@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Task Tracker</h1>
+      <button id="enable-alerts-btn" type="button" class="secondary-btn">Enable alerts</button>
+    </header>
+
+    <div id="reminder-banner" class="banner hidden" role="status" aria-live="polite"></div>
+
+    <form id="task-form" class="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Add a task (e.g. Renew domain invoice Friday at 4 PM, urgent)"
+        autocomplete="off"
+        required
+      />
+      <button id="voice-btn" type="button" class="secondary-btn hidden">Voice</button>
+      <button type="submit" class="primary-btn">Add</button>
+    </form>
+
+    <div class="filters" role="tablist" aria-label="Filter tasks">
+      <button type="button" class="filter-btn active" data-filter="all">All</button>
+      <button type="button" class="filter-btn" data-filter="active">Active</button>
+      <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
